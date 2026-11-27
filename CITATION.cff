@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Growth-stage-aware machine learning for district rice yield prediction in South India (code)"
+authors:
+  - family-names: "Varma"
+    given-names: "Vunnam Sandeep"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+version: "1.0.0"
+date-released: "2026-11-18"
+license: MIT
+repository-code: "https://github.com/<user>/rice-yield-stage-ensemble"
+# doi: "10.5281/zenodo.XXXXXXX"

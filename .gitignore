@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+imd_raw/
+appeears_raw/
+weather_out/
+yield_out/
+ndvi_out/
+model_in/
+model_out*/
+figures/
+*.csv
+!stage_calendar.csv
+!district_mapping_des_to_2001.csv
+*.geojson
+!appeears_region.geojson
+.env

@@ -1,0 +1,11 @@
+current_state,season,anchor_crop,pre_start,est_start,veg_start,rep_start,gf_start,gf_end,note
+Andhra Pradesh,wet,Kharif,16,19,22,26,29,31,Transplant Jul; harvest Nov
+Telangana,wet,Kharif,16,19,22,26,29,31,Transplant Jul; harvest Nov
+Karnataka,wet,Kharif,16,19,22,26,29,31,Transplant Jul-Aug; harvest Nov
+Kerala,wet,Mundakan (Winter),23,26,29,32,35,37,Mundakan is the larger of Autumn+Winter; transplant Sep-Oct; harvest Dec-Jan
+Andhra Pradesh,dry,Rabi,31,34,37,41,44,46,Transplant Dec; harvest Mar-Apr (year+1)
+Telangana,dry,Rabi,31,34,37,41,44,46,Transplant Dec; harvest Mar-Apr (year+1)
+Karnataka,dry,Rabi+Summer,31,34,37,41,44,46,Transplant Dec-Jan; harvest Apr (year+1)
+Kerala,dry,Puncha (Summer),31,34,37,41,44,46,Transplant Dec-Jan; harvest Mar-Apr (year+1)
+Tamil Nadu,annual,Samba,23,26,29,33,36,38,"Samba is the dominant TN crop; transplant Sep-Oct; harvest Jan-Feb (DA&FW 2024, Appendix II); heading at NDVI peak late Nov-Dec"
+Puducherry,annual,Samba,23,26,29,33,36,38,Follows TN Samba calendar

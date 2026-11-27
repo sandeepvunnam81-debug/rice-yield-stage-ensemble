@@ -1,0 +1,147 @@
+state,des_district,unit_2001,dist_code_2001,relation,note
+Andhra Pradesh,Anantapur,Anantapur,2822,same,
+Andhra Pradesh,Sri sathya sai,Anantapur,2822,child,"Carved from Anantapur, 2022"
+Andhra Pradesh,Chittoor,Chittoor,2823,same,
+Andhra Pradesh,Tirupati,Chittoor,2823,child_multi,"2022; mainly Chittoor, also Gudur and Sullurpeta divisions of Nellore - CHECK"
+Andhra Pradesh,Kadapa,Cuddapah,2820,same,Renamed (YSR Kadapa)
+Andhra Pradesh,Annamayya,Cuddapah,2820,child_multi,"2022; Rajampet and Rayachoti from Kadapa, Madanapalle from Chittoor - CHECK"
+Andhra Pradesh,East godavari,East Godavari,2814,same,
+Andhra Pradesh,Kakinada,East Godavari,2814,child,"Carved from East Godavari, 2022"
+Andhra Pradesh,Konaseema,East Godavari,2814,child,"Carved from East Godavari, 2022"
+Andhra Pradesh,Guntur,Guntur,2817,same,
+Andhra Pradesh,Palnadu,Guntur,2817,child,"Carved from Guntur, 2022"
+Andhra Pradesh,Bapatla,Guntur,2817,child_multi,"2022; Bapatla and Repalle from Guntur, Chirala from Prakasam - CHECK"
+Andhra Pradesh,Krishna,Krishna,2816,same,
+Andhra Pradesh,Ntr,Krishna,2816,child,"Carved from Krishna, 2022"
+Andhra Pradesh,Kurnool,Kurnool,2821,same,
+Andhra Pradesh,Nandyal,Kurnool,2821,child,"Carved from Kurnool, 2022"
+Andhra Pradesh,Spsr nellore,Nellore,2819,same,Renamed (SPSR Nellore)
+Andhra Pradesh,Prakasam,Prakasam,2818,same,
+Andhra Pradesh,Srikakulam,Srikakulam,2811,same,
+Andhra Pradesh,Visakhapatanam,Visakhapatnam,2813,same,
+Andhra Pradesh,Anakapalli,Visakhapatnam,2813,child,"Carved from Visakhapatnam, 2022"
+Andhra Pradesh,Alluri sitharama raju,Visakhapatnam,2813,child_multi,"2022; Paderu agency from Visakhapatnam, Rampachodavaram and Chintoor from East Godavari - CHECK"
+Andhra Pradesh,Vizianagaram,Vizianagaram,2812,same,
+Andhra Pradesh,Parvathipuram manyam,Vizianagaram,2812,child_multi,"2022; mainly Vizianagaram, a few mandals from Srikakulam - CHECK"
+Andhra Pradesh,West godavari,West Godavari,2815,same,
+Andhra Pradesh,Eluru,West Godavari,2815,child_multi,"2022; mainly West Godavari, Nuzvid and Kaikaluru from Krishna - CHECK"
+Telangana,Adilabad,Adilabad,2801,same,
+Telangana,Mancherial,Adilabad,2801,child,"Carved from Adilabad, 2016"
+Telangana,Nirmal,Adilabad,2801,child,"Carved from Adilabad, 2016"
+Telangana,Komaram bheem asifabad,Adilabad,2801,child,"Carved from Adilabad, 2016"
+Telangana,Hyderabad,Hyderabad,2805,drop,Urban district with negligible rice; reported only 1997-2000
+Telangana,Karimnagar,Karimnagar,2803,same,
+Telangana,Jagitial,Karimnagar,2803,child,"Carved from Karimnagar, 2016"
+Telangana,Peddapalli,Karimnagar,2803,child,"Carved from Karimnagar, 2016"
+Telangana,Rajanna,Karimnagar,2803,child,"Rajanna Sircilla, carved from Karimnagar, 2016"
+Telangana,Khammam,Khammam,2810,same,
+Telangana,Bhadradri,Khammam,2810,child,"Bhadradri Kothagudem, carved from Khammam, 2016"
+Telangana,Mahbubnagar,Mahbubnagar,2807,same,
+Telangana,Nagarkurnool,Mahbubnagar,2807,child,"Carved from Mahbubnagar, 2016"
+Telangana,Wanaparthy,Mahbubnagar,2807,child,"Carved from Mahbubnagar, 2016"
+Telangana,Jogulamba,Mahbubnagar,2807,child,"Jogulamba Gadwal, carved from Mahbubnagar, 2016"
+Telangana,Narayanapet,Mahbubnagar,2807,child,"Carved from Mahbubnagar, 2019"
+Telangana,Medak,Medak,2804,same,
+Telangana,Sangareddy,Medak,2804,child,"Carved from Medak, 2016"
+Telangana,Siddipet,Medak,2804,child_multi,"2016; mainly Medak, also mandals from Karimnagar and Warangal - CHECK"
+Telangana,Nalgonda,Nalgonda,2808,same,
+Telangana,Suryapet,Nalgonda,2808,child,"Carved from Nalgonda, 2016"
+Telangana,Yadadri,Nalgonda,2808,child_multi,"Yadadri Bhuvanagiri, 2016; mainly Nalgonda, a few mandals from Rangareddy - CHECK"
+Telangana,Nizamabad,Nizamabad,2802,same,
+Telangana,Kamareddy,Nizamabad,2802,child,"Carved from Nizamabad, 2016"
+Telangana,Rangareddi,Rangareddi,2806,same,
+Telangana,Medchal,Rangareddi,2806,child,"Medchal-Malkajgiri, carved from Rangareddy, 2016"
+Telangana,Vikarabad,Rangareddi,2806,child_multi,"2016; mainly Rangareddy, a few mandals from Mahbubnagar - CHECK"
+Telangana,Warangal,Warangal,2809,same,"Warangal (Rural), renamed Warangal 2021"
+Telangana,Hanumakonda,Warangal,2809,child_multi,"Warangal Urban, renamed 2021; mainly Warangal, a few mandals from Karimnagar - CHECK"
+Telangana,Jangoan,Warangal,2809,child_multi,"Jangaon, 2016; mainly Warangal, a few mandals from Nalgonda - CHECK"
+Telangana,Mahabubabad,Warangal,2809,child_multi,"2016; mainly Warangal, a few mandals from Khammam - CHECK"
+Telangana,Jayashankar,Warangal,2809,child_multi,"Jayashankar Bhupalpally, 2016; Warangal and Karimnagar (Mahadevpur area) - CHECK"
+Telangana,Mulugu,Warangal,2809,child,"Carved from Jayashankar Bhupalpally, 2019"
+Karnataka,Bagalkot,Bagalkot,2902,same,
+Karnataka,Bengaluru urban,Bangalore,2920,same,
+Karnataka,Bangalore rural,Bangalore Rural,2921,same,
+Karnataka,Ramanagara,Bangalore Rural,2921,child,"Carved from Bangalore Rural, 2007"
+Karnataka,Belgaum,Belgaum,2901,same,
+Karnataka,Bellary,Bellary,2912,same,
+Karnataka,Vijayanagar,Bellary,2912,child,"Vijayanagara, carved from Bellary, 2021"
+Karnataka,Bidar,Bidar,2905,same,
+Karnataka,Bijapur,Bijapur,2903,same,
+Karnataka,Chamarajanagar,Chamarajanagar,2927,same,
+Karnataka,Chikmagalur,Chikmagalur,2917,same,
+Karnataka,Chitradurga,Chitradurga,2913,same,
+Karnataka,Dakshin kannad,Dakshina Kannada,2924,same,
+Karnataka,Davangere,Davanagere,2914,same,
+Karnataka,Dharwad,Dharwad,2909,same,
+Karnataka,Gadag,Gadag,2908,same,
+Karnataka,Gulbarga,Gulbarga,2904,same,
+Karnataka,Yadgir,Gulbarga,2904,child,"Carved from Gulbarga, 2010"
+Karnataka,Hassan,Hassan,2923,same,
+Karnataka,Haveri,Haveri,2911,same,
+Karnataka,Kodagu,Kodagu,2925,same,
+Karnataka,Kolar,Kolar,2919,same,
+Karnataka,Chikballapur,Kolar,2919,child,"Carved from Kolar, 2007"
+Karnataka,Koppal,Koppal,2907,same,
+Karnataka,Mandya,Mandya,2922,same,
+Karnataka,Mysore,Mysore,2926,same,
+Karnataka,Raichur,Raichur,2906,same,
+Karnataka,Shimoga,Shimoga,2915,same,
+Karnataka,Tumkur,Tumkur,2918,same,
+Karnataka,Udupi,Udupi,2916,same,
+Karnataka,Uttar kannad,Uttara Kannada,2910,same,
+Kerala,Alappuzha,Alappuzha,3211,same,
+Kerala,Ernakulam,Ernakulam,3208,same,
+Kerala,Idukki,Idukki,3209,same,
+Kerala,Kannur,Kannur,3202,same,
+Kerala,Kasaragod,Kasaragod,3201,same,
+Kerala,Kollam,Kollam,3213,same,
+Kerala,Kottayam,Kottayam,3210,same,
+Kerala,Kozhikode,Kozhikode,3204,same,
+Kerala,Malappuram,Malappuram,3205,same,
+Kerala,Palakkad,Palakkad,3206,same,
+Kerala,Pathanamthitta,Pathanamthitta,3212,same,
+Kerala,Thiruvananthapuram,Thiruvananthapuram,3214,same,
+Kerala,Thrissur,Thrissur,3207,same,
+Kerala,Wayanad,Wayanad,3203,same,
+Tamil Nadu,Ariyalur,Perambalur,3316,merge,"Ariyalur was inside Perambalur in DES data until 2007, so the 2001 units Ariyalur (3317) and Perambalur (3316) are merged into one analysis unit"
+Tamil Nadu,Perambalur,Perambalur,3316,same,Analysis unit also includes 2001 Ariyalur (3317)
+Tamil Nadu,Chennai,Chennai,3302,drop,Urban district with negligible rice
+Tamil Nadu,Coimbatore,Coimbatore,3312,same,
+Tamil Nadu,Tiruppur,Coimbatore,3312,child_multi,"2009; from Coimbatore and Erode - CHECK"
+Tamil Nadu,Cuddalore,Cuddalore,3318,same,
+Tamil Nadu,Dharmapuri,Dharmapuri,3305,same,
+Tamil Nadu,Krishnagiri,Dharmapuri,3305,child,"Carved from Dharmapuri, 2004"
+Tamil Nadu,Dindigul,Dindigul,3313,same,
+Tamil Nadu,Erode,Erode,3310,same,
+Tamil Nadu,Kanchipuram,Kancheepuram,3303,same,
+Tamil Nadu,Chengalpattu,Kancheepuram,3303,child,"Carved from Kancheepuram, 2019"
+Tamil Nadu,Kanniyakumari,Kanniyakumari,3330,same,
+Tamil Nadu,Karur,Karur,3314,same,
+Tamil Nadu,Madurai,Madurai,3324,same,
+Tamil Nadu,Nagapattinam,Nagapattinam,3319,same,
+Tamil Nadu,Mayiladuthurai,Nagapattinam,3319,child,"Carved from Nagapattinam, 2020"
+Tamil Nadu,Namakkal,Namakkal,3309,same,
+Tamil Nadu,Pudukkottai,Pudukkottai,3322,same,
+Tamil Nadu,Ramanathapuram,Ramanathapuram,3327,same,
+Tamil Nadu,Salem,Salem,3308,same,
+Tamil Nadu,Sivaganga,Sivaganga,3323,same,
+Tamil Nadu,Thanjavur,Thanjavur,3321,same,
+Tamil Nadu,The nilgiris,The Nilgiris,3311,same,
+Tamil Nadu,Theni,Theni,3325,same,
+Tamil Nadu,Thiruvallur,Thiruvallur,3301,same,
+Tamil Nadu,Thiruvarur,Thiruvarur,3320,same,
+Tamil Nadu,Thoothukudi,Thoothukkudi,3328,same,
+Tamil Nadu,Tiruchirappalli,Tiruchirappalli,3315,same,
+Tamil Nadu,Tirunelveli,Tirunelveli,3329,same,
+Tamil Nadu,Thenkasi,Tirunelveli,3329,child,"Tenkasi, carved from Tirunelveli, 2019"
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,3306,same,
+Tamil Nadu,Vellore,Vellore,3304,same,
+Tamil Nadu,Ranipet,Vellore,3304,child,"Carved from Vellore, 2019"
+Tamil Nadu,Tirupathur,Vellore,3304,child,"Carved from Vellore, 2019"
+Tamil Nadu,Villupuram,Viluppuram,3307,same,
+Tamil Nadu,Kallakurichi,Viluppuram,3307,child,"Carved from Viluppuram, 2019"
+Tamil Nadu,Virudhunagar,Virudhunagar,3326,same,
+Puducherry,Karaikal,Karaikal,3404,same,
+Puducherry,Mahe,Mahe,3403,drop,Reported only 1998-2001
+Puducherry,Pondicherry,Pondicherry,3402,same,
+Puducherry,Yanam,Yanam,3401,same,

@@ -1,0 +1,199 @@
+absl-py==2.5.1
+affine==3.0.1
+annotated-types==0.8.0
+anyio==4.15.1
+argcomplete==3.1.4
+ast_serialize==0.11.2
+attrs==26.1.0
+babel==2.18.0
+backrefs==8.1
+beautifulsoup4==4.15.0
+blinker==1.9.0
+camelot-py==1.0.9
+certifi==2026.10.18
+cffi==2.1.1
+cftime==1.6.6.1
+chardet==7.7.0
+charset-normalizer==3.5.1
+claude-agent-sdk==0.2.172
+click==8.5.0
+cloudpickle==3.1.2
+cobble==0.1.4
+colorama==0.4.6
+conan==2.32.0
+contourpy==1.4.0
+cryptography==50.0.1
+cuda-bindings @ file:///tmp/cw/cuda_bindings-13.5.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl#sha256=d47b6f6d0398f97c82e2525eefb02e7252848e48c902824f6a6b6467a5902894
+cuda-pathfinder @ file:///tmp/cw/cuda_pathfinder-1.9.0-py3-none-any.whl#sha256=622df7440f7702f36b7a02a1699aa0b084fe04034d9939188fee9b16d0c36366
+cuda-toolkit @ file:///tmp/cw/cuda_toolkit-13.2.2-py2.py3-none-any.whl#sha256=d12edc1aad1356236a2ee10c0d794b1aff5d3e79bfeca54867c3bb8e5afd87b0
+cycler==0.12.1
+dbus-python==1.3.2
+defusedxml==0.7.1
+distro==1.9.0
+docopt==0.6.2
+et_xmlfile==2.0.0
+fasteners==0.20
+filelock==4.2.12
+Flask==3.1.3
+flatbuffers==25.12.19
+fonttools==4.67.0
+fsspec==2026.9.0
+geopandas==1.2.0
+ghp-import==2.1.0
+greenlet==3.5.6
+grip==4.6.2
+h11==0.16.0
+httpcore2==2.13.1
+httplib2==0.20.4
+httpx2==2.13.1
+idna==3.20
+ImageIO==2.38.1
+imageio-ffmpeg==0.6.0
+img2pdf==0.6.3
+iniconfig==2.3.0
+itsdangerous==2.2.0
+Jinja2==3.1.6
+joblib==1.6.0
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+kiwisolver==1.5.1
+launchpadlib==1.11.0
+lazr.restfulclient==0.14.6
+lazr.uri==1.0.6
+lazy-loader==0.6
+librt==0.15.0
+lightgbm==4.7.0
+lxml==6.1.3
+magika==0.6.3
+mammoth==1.11.0
+Markdown==3.11
+markdown-it-py==4.2.0
+markdownify==1.2.3
+markitdown==0.1.7
+marko==2.1.2
+MarkupSafe==3.0.3
+matplotlib==3.11.2
+mcp==2.3.0
+mcp-types==2.3.0
+mdurl==0.1.2
+mediapipe==0.10.32
+mergedeep==1.3.4
+mistune==3.4.0
+mkdocs==1.6.1
+mkdocs-get-deps==0.2.2
+mkdocs-material==9.7.7
+mkdocs-material-extensions==1.3.1
+mpmath==1.3.0
+mypy==2.3.1
+mypy_extensions==1.1.0
+narwhals==2.27.1
+netCDF4==1.7.5.1.post1
+networkx==3.7
+numpy==2.5.3
+nvidia-cublas @ file:///tmp/cw/nvidia_cublas-13.4.1.3-py3-none-manylinux_2_27_x86_64.whl#sha256=a5917cb642cfb07f4a0231ee16aec7e2e0357d8cb8b1b78a0c9c68dba3e6afc7
+nvidia-cuda-cupti @ file:///tmp/cw/nvidia_cuda_cupti-13.2.86-py3-none-manylinux_2_25_x86_64.whl#sha256=8fa29f15dd8336181f961764d9d95236fc6b931dd0c8fcf8cd70aab0c310b586
+nvidia-cuda-nvrtc @ file:///tmp/cw/nvidia_cuda_nvrtc-13.2.86-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl#sha256=8111c5130e967b78222ea2124145f8efe9ce201b752b2579a2513100a53be1c5
+nvidia-cuda-runtime @ file:///tmp/cw/nvidia_cuda_runtime-13.2.86-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl#sha256=3498247680dfddce31bad102af7e3e26fc795342a3cac64722bb0fa95e7f60f0
+nvidia-cudnn-cu13 @ file:///tmp/cw/nvidia_cudnn_cu13-9.26.0.51-py3-none-manylinux_2_27_x86_64.whl#sha256=9c976d539786698c71d6bcdbe2053b7485fae062ff7e1215d2f2ff67b1a2149a
+nvidia-cufft @ file:///tmp/cw/nvidia_cufft-12.2.0.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl#sha256=34da27fadf3979b0b042c43823f0530be8408b86df31ee0108e1ca0b621d4ef6
+nvidia-cufile @ file:///tmp/cw/nvidia_cufile-1.17.1.22-py3-none-manylinux_2_27_x86_64.whl#sha256=87feaf8c3ad20d3d03a01933181801ff6892bace5c8f0b1e4b48f319d3e62d36
+nvidia-cusolver @ file:///tmp/cw/nvidia_cusolver-12.2.0.11-py3-none-manylinux_2_27_x86_64.whl#sha256=fab5778f6769947389a1a6abc07e635576825a08c0ffc68c3ae7f1392c794b42
+nvidia-cusparse @ file:///tmp/cw/nvidia_cusparse-12.7.10.12-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl#sha256=25907c75e4db1581685f06f61cc6cdecc04611765516a52373e0a18ebd69fa00
+nvidia-cusparselt-cu13 @ file:///tmp/cw/nvidia_cusparselt_cu13-0.8.1-py3-none-manylinux2014_x86_64.whl#sha256=786ce87568c303fadb5afcc7102d454cd3040d75f6f8626f5db460d1871f4dd0
+nvidia-nccl-cu13 @ file:///tmp/cw/nvidia_nccl_cu13-2.30.7-py3-none-manylinux_2_18_x86_64.whl#sha256=cefa7fdb9710efd0f39c5f1be1d61ff6fc9a996c451265bd7fbdcf9455ed4b50
+nvidia-nvjitlink @ file:///tmp/cw/nvidia_nvjitlink-13.2.86-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl#sha256=285a9cead9924391588d794400bdd7e8f9d1a277a7d78ed79acfa0ea702a14dd
+nvidia-nvshmem-cu13 @ file:///tmp/cw/nvidia_nvshmem_cu13-3.7.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl#sha256=b9a4f843c62b5dded8ad33fd6d220e007dcd39f06cee549292f5ba14ce4c235c
+nvidia-nvtx @ file:///tmp/cw/nvidia_nvtx-13.2.86-py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.whl#sha256=968ce72baee2a01791c7d3254000eac81f24677b0b91c62d21b449a1f309c245
+oauthlib==3.2.2
+odfpy==1.4.1
+onnxruntime==1.29.0
+opencv-contrib-python==5.0.0.93
+opencv-python==5.0.0.93
+opencv-python-headless==5.0.0.93
+openpyxl==3.1.5
+opentelemetry-api==1.45.0
+packaging==26.3
+paginate==0.5.7
+pandas==3.0.5
+patch-ng==1.19.1
+path-and-address==2.0.1
+pathspec==1.1.1
+pdf2image==1.17.0
+pdfkit==1.0.0
+pdfminer.six==20260107
+pdfplumber==0.11.10
+pikepdf==10.16.0
+pillow==12.3.0
+pipx==1.4.3
+platformdirs==4.13.5
+playwright==1.63.0
+pluggy==1.6.0
+protobuf==7.36.1
+psutil==7.2.2
+pycparser==3.0
+pydantic==2.13.5
+pydantic_core==2.46.5
+pyee==13.0.1
+pyflakes==4.1.0
+Pygments==2.21.0
+PyGObject==3.48.2
+PyJWT==2.15.0
+pymdown-extensions==12.3
+pyogrio==0.13.0
+pyoo==1.4
+pyparsing==3.3.3
+pypdf==6.17.0
+pypdfium2==5.13.0
+pyproj==3.8.0
+pytesseract==0.3.13
+pytest==9.1.1
+python-apt==2.7.7+ubuntu5.3
+python-calamine==0.8.2
+python-dateutil==2.9.0.post0
+python-docx==1.2.0
+python-dotenv==1.2.3
+python-multipart==0.0.32
+python-pptx==1.0.2
+PyYAML==6.0.3
+pyyaml_env_tag==1.1
+rasterio==1.5.2
+referencing==0.37.0
+reportlab==5.0.1
+requests==2.34.2
+rpds-py==2026.6.3
+scikit-image==0.26.0
+scikit-learn==1.9.1
+scipy==1.18.1
+seaborn==0.13.2
+setuptools==84.0.0
+shapely==2.2.0
+six==1.17.0
+sniffio==1.3.1
+sounddevice==0.5.6
+soupsieve==2.9.2
+sse-starlette==3.4.11
+starlette==1.7.0
+sympy==1.14.0
+tabula-py==2.10.0
+tabulate==0.10.0
+threadpoolctl==3.7.0
+tifffile==2026.9.20
+toml==0.10.2
+torch @ file:///tmp/torchwhl/torch-2.15.0-cp313-cp313-manylinux_2_28_x86_64.whl#sha256=241fea2bac4ed8351307cd13eca5020fbe231f990891be299cf683897caebfbc
+triton @ file:///tmp/cw/triton-3.9.0-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl#sha256=5e52ab4e2f1d64f0ac494c9aa723697b793f81a91c4cae4c36608ca0bc4267bf
+truststore==0.10.4
+typing-inspection==0.4.4
+typing_extensions==4.16.0
+unoserver==3.7
+urllib3==2.8.0
+userpath==1.9.1
+uvicorn==0.54.0
+wadllib==1.3.6
+Wand==0.7.2
+watchdog==6.0.0
+Werkzeug==3.1.9
+wheel==0.48.0
+xarray==2026.9.0
+xlsxwriter==3.2.9
+xmltodict==0.13.0
+yq==3.1.0
