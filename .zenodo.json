@@ -1,0 +1,42 @@
+{
+  "title": "Growth-stage-aware machine learning for district-level rice yield estimation in South India: code",
+  "upload_type": "software",
+  "description": "Code accompanying the manuscript \"Growth-Stage-Aware Machine Learning for District-Level Rice Yield Estimation in South India\" (submitted to Earth Science Informatics). It covers district-boundary harmonisation, IMD weather and MODIS vegetation-index processing, construction of the rice-phenology proxy masks, the ridge, LightGBM, CNN-LSTM and ensemble models, rolling-origin evaluation and the reproduction of every table and figure.",
+  "creators": [
+    {
+      "name": "Varma, V. Sandeep",
+      "affiliation": "Department of Genetics and Plant Breeding, Agricultural College, Bapatla, Acharya N.G. Ranga Agricultural University (ANGRAU), Bapatla, Andhra Pradesh, India",
+      "orcid": "0009-0003-3926-1259"
+    },
+    {
+      "name": "Raj Rushi K., V.S.L.",
+      "affiliation": "Department of Soil Science and Agricultural Chemistry, KL College of Agriculture, Koneru Lakshmaiah Education Foundation (KLEF), Guntur, Andhra Pradesh, India"
+    },
+    {
+      "name": "Muqsith, Shaik Abdul",
+      "affiliation": "Department of Genetics and Plant Breeding, Agricultural College, Bapatla, Acharya N.G. Ranga Agricultural University (ANGRAU), Bapatla, Andhra Pradesh, India"
+    },
+    {
+      "name": "Palamur, Archana",
+      "affiliation": "International Crops Research Institute for the Semi-Arid Tropics (ICRISAT), Patancheru, Hyderabad, Telangana, India"
+    },
+    {
+      "name": "Deekshitha, D.K.D.",
+      "affiliation": "Department of Soil Science and Agricultural Chemistry, SKY College of Agricultural Sciences, Etcherla, Srikakulam, Andhra Pradesh, India"
+    },
+    {
+      "name": "Tejaswini, K.",
+      "affiliation": "Department of Genetics and Plant Breeding, Agricultural College, Bapatla, Acharya N.G. Ranga Agricultural University (ANGRAU), Bapatla, Andhra Pradesh, India"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "rice yield",
+    "crop growth stages",
+    "MODIS",
+    "machine learning",
+    "India",
+    "hindcast"
+  ]
+}
